@@ -1,0 +1,147 @@
+/* Design tokens — Artaza Portfolio (Luxury Editorial + Modern Engineering)
+ * Warm neutrals with ember orange accent. No blue or green.
+ * Dark is the default; light theme activates via [data-theme="light"].
+ */
+
+:root,
+[data-theme='dark'] {
+  /* Canonical spec tokens — Dark (default) */
+  --bg: #100f0e;
+  --text: #f5f1ea;
+  --muted: #a8a29b;
+  --surface: #1b1917;
+  --surface-raised: #252220;
+  --border: rgba(245, 241, 234, 0.12);
+  --accent: #ff7a45;
+  --on-accent: #181513;
+
+  /* Mapped app colour tokens */
+  --color-bg: var(--bg);
+  --color-bg-elevated: #151311;
+  --color-surface: var(--surface);
+  --color-surface-elevated: var(--surface-raised);
+
+  --color-text: var(--text);
+  --color-text-secondary: var(--muted);
+  --color-text-muted: rgba(245, 241, 234, 0.62);
+
+  --color-border: var(--border);
+  --color-border-strong: rgba(245, 241, 234, 0.24);
+
+  --color-accent: var(--accent);
+  --color-accent-text: var(--on-accent);
+  --color-accent-soft: rgba(255, 122, 69, 0.14);
+
+  /* Texture tokens (grid & grain) */
+  --color-grid-line: rgba(245, 241, 234, 0.045);
+  --color-grain-dot: rgba(245, 241, 234, 0.06);
+
+  /* Shadows */
+  --shadow-subtle: 0 8px 30px rgba(0, 0, 0, 0.35);
+  --shadow-elevated: 0 24px 60px rgba(0, 0, 0, 0.55);
+
+  color-scheme: dark;
+}
+
+[data-theme='light'] {
+  /* Canonical spec tokens — Light */
+  --bg: #f7f3ee;
+  --text: #181513;
+  --muted: #625c56;
+  --surface: #ffffff;
+  --surface-raised: #efe9e2;
+  --border: rgba(24, 21, 19, 0.12);
+  --accent: #b0431a;
+  --on-accent: #ffffff;
+
+  /* Mapped app colour tokens */
+  --color-bg: var(--bg);
+  --color-bg-elevated: #f2ece5;
+  --color-surface: var(--surface);
+  --color-surface-elevated: var(--surface-raised);
+
+  --color-text: var(--text);
+  --color-text-secondary: var(--muted);
+  --color-text-muted: rgba(24, 21, 19, 0.62);
+
+  --color-border: var(--border);
+  --color-border-strong: rgba(24, 21, 19, 0.22);
+
+  --color-accent: var(--accent);
+  --color-accent-text: var(--on-accent);
+  --color-accent-soft: rgba(176, 67, 26, 0.1);
+
+  /* Texture tokens (grid & grain) */
+  --color-grid-line: rgba(24, 21, 19, 0.055);
+  --color-grain-dot: rgba(24, 21, 19, 0.05);
+
+  /* Softer shadows for warm light surfaces */
+  --shadow-subtle: 0 8px 28px rgba(24, 21, 19, 0.07);
+  --shadow-elevated: 0 20px 50px rgba(24, 21, 19, 0.12);
+
+  color-scheme: light;
+}
+
+:root {
+  /* Typography families */
+  --font-display: 'Space Grotesk', system-ui, -apple-system, sans-serif;
+  --font-serif: 'Instrument Serif', Georgia, serif;
+  --font-body: 'Inter', system-ui, -apple-system, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+
+  /* Responsive type scale */
+  --text-hero: clamp(2.75rem, 6.8vw, 6.25rem);
+  --text-finale: clamp(2.25rem, 5.6vw, 5rem);
+  --text-h2: clamp(2rem, 4.4vw, 3.75rem);
+  --text-h3: clamp(1.375rem, 2.2vw, 1.875rem);
+  --text-body-lg: clamp(1.0625rem, 1.4vw, 1.25rem);
+  --text-body: 1rem;
+  --text-sm: 0.875rem;
+  --text-xs: 0.75rem;
+
+  /* Spacing scale */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.25rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-10: 2.5rem;
+  --space-12: 3rem;
+  --space-16: 4rem;
+  --space-20: 5rem;
+  --space-24: 6rem;
+  --space-32: 8rem;
+
+  --section-py: clamp(4.5rem, 9vw, 8.5rem);
+  --nav-height: 4.5rem;
+
+  /* Container widths */
+  --container-sm: 48rem;
+  --container-md: 64rem;
+  --container-lg: 80rem;
+  --container-xl: 90rem;
+  --container-px: clamp(1.25rem, 4vw, 3.5rem);
+
+  /* Radii */
+  --radius-none: 0;
+  --radius-sm: 0.375rem;
+  --radius-md: 0.75rem;
+  --radius-lg: 1.25rem;
+  --radius-full: 9999px;
+
+  /* Motion */
+  --ease-editorial: cubic-bezier(0.16, 1, 0.3, 1);
+  --duration-micro: 200ms;
+  --duration-reveal: 600ms;
+  --duration-hero: 900ms;
+  --duration-curtain: 900ms;
+
+  /* Z-index layers */
+  --z-base: 0;
+  --z-sticky: 20;
+  --z-nav: 40;
+  --z-cursor: 60;
+  --z-overlay: 80;
+}
