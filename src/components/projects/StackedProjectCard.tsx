@@ -3,6 +3,7 @@ import { motion, useScroll, useTransform } from 'motion/react';
 import { ArrowUpRight, Code2 } from 'lucide-react';
 import type { ProjectItem } from '@/data';
 import { Button } from '@/components/common/Button';
+import { GlassCard } from '@/components/common/GlassCard';
 import { ProjectMedia } from '@/components/projects/ProjectMedia';
 import { cn } from '@/lib/utils';
 
@@ -51,10 +52,11 @@ export function StackedProjectCard({
         top: enableStickyStack ? stickyTopOffset : undefined,
       }}
       className={cn(
-        'rounded-[var(--radius-lg)] border border-[var(--color-border)] bg-[var(--color-surface)] p-5 sm:p-7 lg:p-9 shadow-[var(--shadow-subtle)] origin-top',
+        'origin-top',
         enableStickyStack && 'lg:sticky will-change-transform',
       )}
     >
+      <GlassCard variant="stacked" className="p-5 sm:p-7 lg:p-9">
       <div className="grid grid-cols-1 items-center gap-8 lg:grid-cols-12 lg:gap-10">
         {/* Media column */}
         <div className="lg:col-span-7">
@@ -163,6 +165,7 @@ export function StackedProjectCard({
           )}
         </div>
       </div>
+      </GlassCard>
     </motion.article>
   );
 }

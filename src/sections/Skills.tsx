@@ -1,5 +1,7 @@
 import { motion } from 'motion/react';
 import { Container } from '@/components/common/Container';
+import { GlassBackdrop } from '@/components/common/GlassBackdrop';
+import { GlassCard } from '@/components/common/GlassCard';
 import { SectionHeading } from '@/components/common/SectionHeading';
 import { skillGroups } from '@/data';
 import { useReducedMotion } from '@/hooks/useReducedMotion';
@@ -27,7 +29,9 @@ export function Skills() {
       aria-labelledby="skills-heading"
       className="relative bg-[var(--color-bg-elevated)] py-[var(--section-py)] border-b border-[var(--color-border)]"
     >
-      <Container size="xl">
+      <GlassBackdrop variant="skills" />
+
+      <Container size="xl" className="relative z-[1]">
         <div className="flex flex-col gap-12 sm:gap-14">
           <div id="skills-heading">
             <SectionHeading
@@ -52,13 +56,14 @@ export function Skills() {
                   initial={prefersReducedMotion ? false : 'hidden'}
                   whileInView="visible"
                   viewport={VIEWPORT_ONCE}
-                  className={cn(
-                    'flex flex-col justify-between gap-6 rounded-[var(--radius-lg)] border border-[var(--color-border)] bg-[var(--color-surface)] p-6 sm:p-8',
-                    'transition-colors duration-[var(--duration-micro)] ease-[var(--ease-editorial)] hover:border-[var(--color-border-strong)]',
-                    spanClass,
-                    isWideRow && 'lg:flex-row lg:items-center lg:gap-10',
-                  )}
+                  className={cn(spanClass)}
                 >
+                  <GlassCard
+                    className={cn(
+                      'flex h-full flex-col justify-between gap-6 p-6 sm:p-8',
+                      isWideRow && 'lg:flex-row lg:items-center lg:gap-10',
+                    )}
+                  >
                   <div className={cn('flex flex-col gap-2', isWideRow && 'lg:max-w-sm lg:shrink-0')}>
                     <span className="font-mono text-[11px] tracking-[0.14em] uppercase text-[var(--color-accent)]">
                       {indexLabel}
@@ -84,6 +89,7 @@ export function Skills() {
                       </li>
                     ))}
                   </ul>
+                  </GlassCard>
                 </motion.article>
               );
             })}

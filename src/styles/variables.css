@@ -40,6 +40,59 @@
   --shadow-subtle: 0 8px 30px rgba(0, 0, 0, 0.35);
   --shadow-elevated: 0 24px 60px rgba(0, 0, 0, 0.55);
 
+  /* Smoked-obsidian glass tokens — Dark (applied consistently to all cards) */
+  --glass-bg: rgba(14, 14, 16, 0.62);
+  --glass-bg-hover: rgba(14, 14, 16, 0.72);
+  --glass-bg-stacked: rgba(14, 14, 16, 0.84);
+  --glass-bg-stacked-hover: rgba(14, 14, 16, 0.9);
+  --glass-bg-fallback: rgba(14, 14, 16, 0.94);
+  --glass-border-hairline: rgba(255, 255, 255, 0.09);
+  --glass-border-hairline-hover: rgba(255, 255, 255, 0.16);
+  --glass-sheen: linear-gradient(115deg,
+      transparent 20%,
+      rgba(255, 255, 255, 0.045) 42%,
+      rgba(255, 255, 255, 0.1) 50%,
+      rgba(255, 255, 255, 0.03) 58%,
+      transparent 78%);
+  --glass-edge-top: rgba(255, 255, 255, 0.24);
+  --glass-edge-side: rgba(255, 255, 255, 0.1);
+  --glass-edge-bottom: rgba(255, 255, 255, 0.07);
+  --glass-edge-corner: rgba(255, 255, 255, 0.18);
+  --glass-inset-top: rgba(255, 255, 255, 0.16);
+  --glass-inset-side: rgba(255, 255, 255, 0.06);
+  --glass-inset-bottom: rgba(255, 255, 255, 0.04);
+  --glass-ambient-shadow:
+    0 18px 42px -12px rgba(0, 0, 0, 0.52),
+    0 4px 12px -2px rgba(0, 0, 0, 0.28);
+  --glass-ambient-shadow-hover:
+    0 24px 52px -12px rgba(0, 0, 0, 0.62),
+    0 6px 18px -2px rgba(0, 0, 0, 0.34);
+  --glass-orb-ember: rgba(255, 122, 69, 0.08);
+  --glass-orb-sand: rgba(245, 241, 234, 0.05);
+
+  /* Hero portrait treatment — Dark (preserved cinematic appearance) */
+  --portrait-opacity-mobile: 0.34;
+  --portrait-opacity-sm: 0.46;
+  --portrait-opacity-lg: 0.88;
+  --portrait-filter: contrast(1.03) saturate(0.88) sepia(0.06);
+  --portrait-tint-opacity: 0.2;
+  --portrait-tint-blend: soft-light;
+  --portrait-left-fade: linear-gradient(to right,
+      var(--color-bg) 0%,
+      color-mix(in srgb, var(--color-bg) 68%, transparent) 22%,
+      transparent 52%);
+  --portrait-right-fade: none;
+  --portrait-vertical-fade: linear-gradient(to bottom,
+      color-mix(in srgb, var(--color-bg) 88%, transparent) 0%,
+      transparent 16%,
+      transparent 74%,
+      var(--color-bg) 100%);
+  --portrait-mobile-scrim: linear-gradient(to right,
+      color-mix(in srgb, var(--color-bg) 82%, transparent) 0%,
+      color-mix(in srgb, var(--color-bg) 56%, transparent) 55%,
+      color-mix(in srgb, var(--color-bg) 32%, transparent) 100%);
+  --portrait-grain-opacity: 0.4;
+
   color-scheme: dark;
 }
 
@@ -78,6 +131,58 @@
   /* Softer shadows for warm light surfaces */
   --shadow-subtle: 0 8px 28px rgba(24, 21, 19, 0.07);
   --shadow-elevated: 0 20px 50px rgba(24, 21, 19, 0.12);
+
+  /* Airy warm-stone frosted glass tokens — Light (applied consistently to all cards) */
+  --glass-bg: rgba(242, 239, 234, 0.72);
+  --glass-bg-hover: rgba(235, 231, 225, 0.84);
+  --glass-bg-stacked: rgba(242, 239, 234, 0.9);
+  --glass-bg-stacked-hover: rgba(235, 231, 225, 0.93);
+  --glass-bg-fallback: rgba(242, 239, 234, 0.96);
+  --glass-border-hairline: rgba(36, 33, 30, 0.16);
+  --glass-border-hairline-hover: rgba(36, 33, 30, 0.26);
+  --glass-sheen: linear-gradient(115deg,
+      transparent 34%,
+      rgba(255, 255, 255, 0.55) 47%,
+      rgba(120, 114, 108, 0.12) 53%,
+      transparent 66%);
+  --glass-edge-top: rgba(255, 255, 255, 0.8);
+  --glass-edge-side: rgba(255, 255, 255, 0.36);
+  --glass-edge-bottom: rgba(36, 33, 30, 0.08);
+  --glass-edge-corner: rgba(255, 255, 255, 0.65);
+  --glass-inset-top: rgba(255, 255, 255, 0.65);
+  --glass-inset-side: rgba(255, 255, 255, 0.24);
+  --glass-inset-bottom: rgba(36, 33, 30, 0.04);
+  --glass-ambient-shadow: 0 10px 28px -20px rgba(28, 25, 23, 0.22);
+  --glass-ambient-shadow-hover: 0 18px 36px -22px rgba(28, 25, 23, 0.28);
+  --glass-orb-ember: rgba(176, 67, 26, 0.06);
+  --glass-orb-sand: rgba(204, 173, 138, 0.15);
+
+  /* Hero portrait treatment — Light (natural, sharp, high-clarity editorial) */
+  --portrait-opacity-mobile: 0.58;
+  --portrait-opacity-sm: 0.72;
+  --portrait-opacity-lg: 1;
+  --portrait-filter: contrast(1.06) saturate(1.02);
+  --portrait-tint-opacity: 0;
+  --portrait-tint-blend: normal;
+  --portrait-left-fade: linear-gradient(to right,
+      var(--color-bg) 0%,
+      color-mix(in srgb, var(--color-bg) 82%, transparent) 10%,
+      color-mix(in srgb, var(--color-bg) 42%, transparent) 22%,
+      color-mix(in srgb, var(--color-bg) 14%, transparent) 34%,
+      transparent 46%);
+  --portrait-right-fade: none;
+  --portrait-vertical-fade: linear-gradient(to bottom,
+      color-mix(in srgb, var(--color-bg) 88%, transparent) 0%,
+      transparent 16%,
+      transparent 68%,
+      color-mix(in srgb, var(--color-bg) 28%, transparent) 78%,
+      color-mix(in srgb, var(--color-bg) 68%, transparent) 89%,
+      var(--color-bg) 100%);
+  --portrait-mobile-scrim: linear-gradient(to right,
+      color-mix(in srgb, var(--color-bg) 88%, transparent) 0%,
+      color-mix(in srgb, var(--color-bg) 62%, transparent) 50%,
+      color-mix(in srgb, var(--color-bg) 18%, transparent) 100%);
+  --portrait-grain-opacity: 0.22;
 
   color-scheme: light;
 }

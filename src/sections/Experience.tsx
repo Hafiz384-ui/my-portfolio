@@ -2,6 +2,8 @@ import { useRef } from 'react';
 import { motion, useScroll, useTransform } from 'motion/react';
 import { MapPin } from 'lucide-react';
 import { Container } from '@/components/common/Container';
+import { GlassBackdrop } from '@/components/common/GlassBackdrop';
+import { GlassCard } from '@/components/common/GlassCard';
 import { SectionHeading } from '@/components/common/SectionHeading';
 import { experienceList } from '@/data';
 import { useReducedMotion } from '@/hooks/useReducedMotion';
@@ -33,7 +35,9 @@ export function Experience() {
       aria-labelledby="experience-heading"
       className="relative bg-[var(--color-bg)] py-[var(--section-py)] border-b border-[var(--color-border)]"
     >
-      <Container size="xl">
+      <GlassBackdrop variant="experience" />
+
+      <Container size="xl" className="relative z-[1]">
         <div className="grid grid-cols-1 gap-12 lg:grid-cols-12 lg:gap-16">
           {/* Left column — heading */}
           <div className="lg:col-span-4">
@@ -70,13 +74,15 @@ export function Experience() {
                   initial={prefersReducedMotion ? false : 'hidden'}
                   whileInView="visible"
                   viewport={VIEWPORT_ONCE}
-                  className="relative flex flex-col gap-6 rounded-[var(--radius-lg)] border border-[var(--color-border)] bg-[var(--color-surface)] p-6 sm:p-8"
+                  className="relative"
                 >
-                  {/* Timeline node */}
+                  {/* Timeline node kept outside GlassCard so clip does not crop it */}
                   <span
                     aria-hidden="true"
-                    className="absolute -left-[2.05rem] sm:-left-[2.55rem] top-8 h-3 w-3 rounded-full border-2 border-[var(--color-accent)] bg-[var(--color-bg)]"
+                    className="absolute -left-[2.05rem] sm:-left-[2.55rem] top-8 z-[3] h-3 w-3 rounded-full border-2 border-[var(--color-accent)] bg-[var(--color-bg)]"
                   />
+
+                  <GlassCard className="flex flex-col gap-6 p-6 sm:p-8">
 
                   {/* Role header */}
                   <div className="flex flex-col gap-3 border-b border-[var(--color-border)] pb-5 sm:flex-row sm:items-start sm:justify-between">
@@ -137,6 +143,7 @@ export function Experience() {
                       ))}
                     </ul>
                   )}
+                  </GlassCard>
                 </motion.li>
               ))}
             </ol>

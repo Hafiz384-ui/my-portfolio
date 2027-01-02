@@ -1,5 +1,6 @@
 import { useState } from 'react';
 import { Container } from '@/components/common/Container';
+import { GlassBackdrop } from '@/components/common/GlassBackdrop';
 import { SectionHeading } from '@/components/common/SectionHeading';
 import { ViewCursor } from '@/components/motion/ViewCursor';
 import { StackedProjectCard } from '@/components/projects/StackedProjectCard';
@@ -31,10 +32,12 @@ export function Projects() {
       aria-labelledby="work-heading"
       className="relative bg-[var(--color-bg)] py-[var(--section-py)] border-b border-[var(--color-border)]"
     >
+      <GlassBackdrop variant="projects" />
+
       {/* Moment 9 — "View" cursor circle (desktop fine pointer only) */}
       {enableViewCursor && <ViewCursor active={viewCursorActive} />}
 
-      <Container size="xl">
+      <Container size="xl" className="relative z-[1]">
         {/* Independent Projects — First & Featured */}
         <div className="flex flex-col gap-12 sm:gap-14">
           <div id="work-heading">

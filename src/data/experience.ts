@@ -26,6 +26,6 @@ export const experienceList: ExperienceItem[] = [
       'Contributed to authentication-related backend work and common application workflows.',
       // TODO(VERIFY): Refine to 3-5 exact responsibilities performed personally.
     ],
-    technologies: ['React', 'Next.js', 'TypeScript', 'Node.js', 'Express.js', 'MongoDB'],
+    technologies: ['React', 'Next.js', 'JavaScript', 'TypeScript', 'Node.js', 'Express.js', 'MongoDB'],
   },
 ];

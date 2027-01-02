@@ -54,7 +54,7 @@ export const personalInfo: PersonalInfo = {
   // TODO(VERIFY): Add verified professional email address before Prompt 7.
   email: undefined,
   resumePath: '/resume.pdf',
-  portraitPath: '/images/profile/portrait.webp',
+  portraitPath: '/images/profile/portrait.jpg',
   portraitAlt: 'Portrait of Hafiz Muhammad Artaza, Full Stack MERN Developer',
   github: {
     label: 'GitHub',
